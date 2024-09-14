@@ -1,9 +1,9 @@
 - The use of [mathematical constants](https://en.wikipedia.org/wiki/Constant_(mathematics)) 
     - (for example: $\pi$ is the circumference of a circle divided by its diameter)
 - The use of [mathematical variables](https://en.wikipedia.org/wiki/Variable_(mathematics))
-    - (for example: $x = 42$)
+    - (for example: $x = 42$ )
 - The use of [elementary algebra](https://en.wikipedia.org/wiki/Algebra#Elementary_algebra) to solve for a variable, referencing previously defined variables
-    - (for example: if $y = 150 - x$, then the value of $y$ is $108$)
+    - (for example: if $y = 150 - x$ then the value of $y$ is $108$)
 - The use of [mathematical functions](https://en.wikipedia.org/wiki/Function_(mathematics)), including passing arguments
     - (for example: if $f(x) = x^2 + 7$ and $z = 5$, then $f(z)$ evaluates to $32$
 - The [order of operations](https://en.wikipedia.org/wiki/Order_of_operations) for basic arithmetic
