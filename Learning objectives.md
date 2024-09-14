@@ -1,7 +1,7 @@
 
-# Foundations
+# Foundational understanding
 
-A student having earned a letter grade of **D** will have demonstrated a **minimal level of understanding** of these concepts, and will be able to do the following. 
+A student having earned a letter grade of a **D** or higher will have demonstrated at least a **minimal level of understanding** of these concepts, and will be able to do the following. 
 
 ## Basics of compilation
 
@@ -53,4 +53,73 @@ A student having earned a letter grade of **D** will have demonstrated a **minim
 
 
 
+# Passing
 
+A student having earned a letter grade of **C** or higher will have demonstrated at least a  **satisfactory passing level of understanding** of these concepts, and will **also** be able to do the following. 
+
+
+## Debugging
+
+* Recognize, identify, and correct
+	* basic syntax errors
+	* basic logic errors
+
+## User-defined data types
+
+* Recognize, read, and write code that
+	* declares and implements a user-defined composite data type
+	* creates a variable whose value is an instance this user-defined composite data type
+
+## Nested code
+
+* Recognize, read, and write code that
+	* combines more than one construct in nested fashion, including
+		* a conditional construct (if, else if, else) nested inside a loop
+
+
+
+# High
+
+A student having earned a letter grade of **B** or higher will have demonstrated at least a  **high level of understanding** of these concepts, and will **also** be able to do the following. 
+
+
+## Sequential collection
+
+* Recognize, read, and write code that
+	* creates a mutable sequential collection and initializes its value from user input
+	* iterates over select elements of the collection whose indices match a specified condition (for example, odd indices)
+
+## Variables
+
+* Recognize, read, and describe
+	* the scope of declared variables
+
+
+# Thorough mastery
+
+A student having earned a letter grade of **A** or higher will have demonstrated at least a **thorough mastery** of these concepts, and will **also** be able to do the following. 
+
+
+
+## User-defined data types
+
+* Recognize, read, and write code that
+	* declares and implements a user-defined composite data type, including
+		* constructors
+		* get and set methods
+		* language-appropriate code equivalent to `toString()`
+	* creates a variable whose value is an instance this user-defined composite data type
+	* prints instances of this type using the above `toString()` equivalent method / function
+
+## Nested loops and control flow
+
+* Recognize, read, and write code that
+	* combines more than one control flow construct in nested fashion, including
+		* a loop nested inside another loop
+
+
+## Sequential collection
+
+* Recognize, read, and write code that
+	* creates a mutable sequential collection and initializes its value from user input
+	* iterates over this collection in reverse order
