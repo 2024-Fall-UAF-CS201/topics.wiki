@@ -31,7 +31,14 @@ A student having earned a letter grade of a **D** or higher will have demonstrat
 ## Variables
 
 * Recognize, read, and write code that
-	* declares and initializes a variable of value type
+	* declares and initializes a mutable variable of value type
+
+## Sequential collection
+
+* Recognize, read, and write code that
+	* creates an empty mutable sequential collection
+	* appends an item to the end of a mutable sequential collection
+	* uses a `for`-each loop to iterate over each element in a sequential collection
 
 
 ## Control flow
@@ -57,7 +64,11 @@ A student having earned a letter grade of a **D** or higher will have demonstrat
 
 A student having earned a letter grade of **C** or higher will have demonstrated at least a  **satisfactory passing level of understanding** of these concepts, and will **also** be able to do the following. 
 
+## Variables
 
+* Recognize, read, and write code that
+	* declares and initializes an immutable variable of value type
+	
 ## Debugging
 
 * Recognize, identify, and correct
