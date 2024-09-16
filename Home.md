@@ -56,7 +56,7 @@ hello
 ## Sequential collection
 
 * Recognize, read, and write code that
-	* creates an empty mutable sequential collection
+	* creates an empty mutable sequential collection ([[vector]])
 	* appends an item to the end of a mutable sequential collection
 	* uses a `for`-each loop to iterate over each element in a sequential collection
 
