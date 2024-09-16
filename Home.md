@@ -90,7 +90,7 @@ while (accumulator < threshold) {
 Use cin as argument
 
 ```c++
-while (cin >> user_input) {
+while (cin >> user_input) {   // Type Ctrl+D to terminate loop
 
 }
 ```
