@@ -1,6 +1,7 @@
-```c++
+```cpp
 int main() {
 
 	return 0;
 }
 ```
+
