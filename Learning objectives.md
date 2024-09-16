@@ -1,7 +1,5 @@
 
-# Foundational understanding
-
-A student having earned a letter grade of a **D** or higher will have demonstrated at least a **minimal level of understanding** of these concepts, and will be able to do the following. 
+# 1)
 
 ## Basics of compilation
 
@@ -60,9 +58,8 @@ A student having earned a letter grade of a **D** or higher will have demonstrat
 
 
 
-# Passing
+# 2)
 
-A student having earned a letter grade of **C** or higher will have demonstrated at least a  **satisfactory passing level of understanding** of these concepts, and will **also** be able to do the following. 
 
 ## Variables
 
@@ -89,9 +86,7 @@ A student having earned a letter grade of **C** or higher will have demonstrated
 
 
 
-# High
-
-A student having earned a letter grade of **B** or higher will have demonstrated at least a  **high level of understanding** of these concepts, and will **also** be able to do the following. 
+# 3)
 
 
 ## Sequential collection
@@ -106,10 +101,7 @@ A student having earned a letter grade of **B** or higher will have demonstrated
 	* the scope of declared variables
 
 
-# Thorough mastery
-
-A student having earned a letter grade of **A** or higher will have demonstrated at least a **thorough mastery** of these concepts, and will **also** be able to do the following. 
-
+# 4)
 
 
 ## User-defined data types
