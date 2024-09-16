@@ -87,6 +87,14 @@ while (accumulator < threshold) {
 }
 ```
 
+Use cin as argument
+
+```c++
+while (cin >> user_input) {
+
+}
+```
+
 ## Functions
 
 * Recognize, read, and write code that
