@@ -41,11 +41,11 @@ hello
 ## I/O
 
 * Recognize, read, and write code that  
-	* prints a message to the standard output stream, where the contents of the message are
+	* [[prints a message to the standard output stream]], where the contents of the message are
 		* a string, integer, floating point, or character literal
 		* a variable
 		* two or more of the above
-	* reads user input from the standard input stream into a variable
+	* [[reads user input from the standard input stream]] into a variable
 
 
 ## Variables
