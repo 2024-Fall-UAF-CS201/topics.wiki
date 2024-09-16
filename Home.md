@@ -102,3 +102,20 @@ while (cin >> user_input) {   // Type Ctrl+D to terminate loop
 	* calls a basic function with arguments
 	* stores the result of a function call in a variable
 
+```c++
+int add_three_numbers(int x, int y, int z) {
+
+	return x + y + z;
+}
+
+string greeting(string first_name) {
+	return "Hello, " + first_name;
+}
+
+int main() {
+
+	auto result = add_three_numbers(17, 100, 3);
+
+	auto g = greeting("John");
+}
+```
