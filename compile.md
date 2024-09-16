@@ -6,7 +6,6 @@ Compile the C++ program from `hello.c++` into the binary executable file `hello`
 $ g++ -std=c++17 -o hello hello.c++
 ```
 
-
 ## Run the program
 
 ```bash

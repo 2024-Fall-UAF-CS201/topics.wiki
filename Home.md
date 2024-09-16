@@ -5,14 +5,38 @@
 	* a [[minimal C++ program]]
 	* [[Hello world in C++]]
 
+## Version control with git
+
+After editing a file
+```bash
+$ git add filename
+$ git commit -m "Human-readable message"
+$ git push
+```
+
+To exclude a file from version control, list it in `.gitignore`
+```
+hello
+```
 ## Literals
 
 * Recognize, read, and write instances of
 	* integer literals
+		* `1`
 	* floating point literals
+		* `3.14`
 	* boolean literals
+		* `true`
+		* `false`
 	* character literals
+		* `'H'`
+		* `'e'`
+		* `'7'`
 	* string literals
+		* `"Hello"`
+		* `"\n"`
+		* `"H"`
+		* `"1"`
 
 ## I/O
 
