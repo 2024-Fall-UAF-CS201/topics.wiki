@@ -57,19 +57,35 @@ hello
 
 * Recognize, read, and write code that
 	* creates an empty mutable sequential collection ([[vector]])
+		* `auto list = std::vector<int>{};`
 	* appends an item to the end of a mutable sequential collection
+		* `list.push_back(17);`
 	* uses a `for`-each loop to iterate over each element in a sequential collection
-
+		* `for (auto item : list) { /* do something with item */ }`
 
 ## Control flow
 
 * Recognize, read, and write code that uses 
 	* a `for` loop that iterates from $i$ to $j$ with increment $\pm k$
+		* `for (auto index = int{i}; index < j; index += k) { /* */ }`
 	* a `for`-each loop that iterates over each element in a collection
+		* `for (auto item : list) { /* do something with item */ }`
 	* a `while` loop and user input to
 		* iterate until an accumulator variable reaches a specified threshold
 		* add user-provided values into a sequential collection
 
+```c++
+auto user_input = int{0};
+auto accumulator = int{0};
+auto threshold = int{100};
+
+while (accumulator < threshold) {
+
+	cin >> user_input;
+
+	accumulator += user_input;
+}
+```
 
 ## Functions
 
