@@ -1,7 +1,7 @@
 
 ## Basics of compilation
 
-* Recognize, read, write, compile, and run 
+* Recognize, read, write, [[compile]], and run 
 	* a [[minimal C++ program]]
 	* [[Hello world in C++]]
 
