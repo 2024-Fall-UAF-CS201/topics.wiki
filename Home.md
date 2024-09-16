@@ -51,7 +51,7 @@ hello
 ## Variables
 
 * Recognize, read, and write code that
-	* declares and initializes a mutable variable of value type
+	* [[declares and initializes a mutable variable]] of value type
 
 ## Sequential collection
 
