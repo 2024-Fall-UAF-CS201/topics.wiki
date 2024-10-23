@@ -54,8 +54,6 @@ You should understand and be able to explain and use basic operators over primit
 * `*=`
 * `/=`
 * `%=`
-* `++`, both pre-increment (++x) and post-increment (x++)
-* `--`, both pre-decrement (--x) and post-decrement (x--)
 
 # Headers
 
