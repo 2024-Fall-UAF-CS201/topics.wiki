@@ -57,7 +57,7 @@ You should understand and be able to explain and use basic operators over primit
 
 # Headers
 
-You should understand, be able to explain, and be able to write statements to include relevant headers in C+=
+You should understand, be able to explain, and be able to write statements to include relevant headers in C++
 
 * Global headers (using <>) vs local headers (using "")
 * List and use common headers including
