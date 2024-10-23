@@ -27,7 +27,7 @@ You should be able to recognize, produce, and describe literal values for each o
 ## More complex types
   
 * std::string
-* std::vector
+* std::[[vector]]
 
 
 # Variables
