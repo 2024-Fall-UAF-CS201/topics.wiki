@@ -4,7 +4,7 @@ The mid-term exam will be an in-class pencil-and-paper exam. Here is a selection
 
 You should be able to write and explain every part of the following programs:
   * The [[minimal C++ program]]
-  * [[Hello, world in C++]]
+  * [[Hello world in C++]]
 
 # Compilation using g++
 
