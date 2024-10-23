@@ -8,7 +8,7 @@ You should be able to write and explain every part of the following programs:
 
 # Compilation using g++
 
-* You should be able to provide the full g++ command needed to compile a C++ program into a named executable using the C++17 standard
+* You should be able to provide the full g++ command needed to [[compile]] a C++ program into a named executable using the C++17 standard
 * You should be able to describe what each part of this command means and does
 
 # Types
