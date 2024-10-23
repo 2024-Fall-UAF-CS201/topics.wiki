@@ -113,7 +113,7 @@ You should be able to read, explain the parts of, and effectively and correctly 
   - The use of a for-each loop to access every element of a vector
   - How to add elements to a vector
   - The use of a traditional for loop to access certain elements of a vector by index
-  - The use of a while loop to access certain elements of a vector by index
+
 
 # Strings
 
