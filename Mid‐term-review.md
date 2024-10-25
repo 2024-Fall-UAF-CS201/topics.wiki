@@ -385,7 +385,7 @@ for (int j{0}; j < items.size(); j += 1) {
 
 Explain why is it important to use #pragma once in headers?
 ```c++
-# pragma once
+#pragma once
 
 // Some code here
 ```
