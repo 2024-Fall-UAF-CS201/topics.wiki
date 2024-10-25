@@ -36,7 +36,7 @@ You should understand and be able to produce and describe how variables are decl
 
 * `int x;`
 * `auto x = 0;`
-* `auto x = int{0};`
+* `auto x = int{0.0};`
 * `auto x = int(0.0);`
 * `auto x = static_cast<int>(0.0);`
 
