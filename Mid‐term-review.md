@@ -149,7 +149,7 @@ C++
 
 ### How to compile a C++ program from the terminal
 
-```
+```bash
 g++ -std=c++17 -o program file.c++
 ```
 
@@ -160,7 +160,7 @@ g++ -std=c++17 -o program file.c++
 
 ### How to compile a C++ program from the terminal with more than one C++ file
 
-```
+```bash
 g++ -std=c++17 -c fileA.c++   # Will create fileA.o, the binary representation of that C++ file
 g++ -std=c++17 -c fileB.c++   # Will create fileB.o, the binary representation of that C++ file
 g++ -std=c++17 -c fileC.c++   # Will create fileC.o, the binary representation of that C++ file
@@ -169,11 +169,11 @@ g++ -o program fileA.o fileB.o fileC.o  # Links the files together along with an
 
 ## Types
 
-* int 1
-* char '1'
-* double 1.0 
-* bool true
-* std::string "1"
+* int `1`
+* char `'1'`
+* double `1.0` 
+* bool `true`
+* std::string `"1"`
 * std::vector
 
 For each of these, you should know what it is and be able to describe it, and identify and provide examples of primitives
